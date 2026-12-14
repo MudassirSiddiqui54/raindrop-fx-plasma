@@ -1,0 +1,13 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Id": "com.raindropfx.wallpaper",
+        "Name": "Raindrop FX",
+        "Description": "Live rain and refraction on glass, based on SardineFish’s Raindrop FX",
+        "Version": "0.1.1",
+        "License": "MIT",
+        "Website": "https://github.com/MudassirSiddiqui54/raindrop-fx-plasma",
+        "Icon": "weather-showers"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
