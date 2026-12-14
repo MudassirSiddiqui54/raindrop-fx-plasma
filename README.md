@@ -2,7 +2,7 @@
 
 A live KDE Plasma 6 wallpaper that makes your desktop look like a rain-covered window. Droplets merge, slide down the glass, and refract the background. The effect runs locally in Qt Quick and OpenGL.
 
-![Live raindrops refracting the Hanabi wallpaper](docs/preview.jpg)
+![Live rain on glass over a lone house](docs/preview.jpg)
 
 Choose a local background image and adjust blur, rain density, speed, mist, or droplet lighting. Storm lightning is optional and off by default. The wallpaper starts at 30 FPS with a 1920-pixel render-width cap. Both are configurable.
 
@@ -66,6 +66,7 @@ Run the offscreen rendering and QML tests with `ctest --test-dir build --output-
 
 - [SardineFish’s Raindrop FX source](https://github.com/SardineFish/raindrop-fx) and [WebGL demo](https://sardinefish.github.io/raindrop-fx/). The Plasma port uses its simulation, droplet texture, and shaders.
 - [Codrops’ RainEffect source](https://github.com/codrops/RainEffect) and [Rain & Water Effects demo](https://tympanus.net/Development/RainEffect/index.html). This inspired SardineFish’s implementation and the wet-glass effect.
-- The preview was captured from the native renderer over [Hanabi](https://github.com/KDE/breeze/tree/Plasma/6.8/wallpapers/Next), by Krystian Zajdel. The background was cropped, blurred, and refracted by the plugin. The preview image is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+The preview is a frame from the native renderer using `alone_house.png` as its background.
 
 The code is covered by the [MIT license](LICENSE). See the [upstream notice](upstream/LICENSE).
